@@ -15,6 +15,11 @@
 - [My Cloud](https://github.com/Tanya-dev28/my-cloud-storage). Файловое хранилище с публичными ссылками и админ-панелью на Django, React и PostgreSQL.
 - [Django RBAC API](https://github.com/Tanya-dev28/django-rbac-api). Разграничение доступа по роли, ресурсу и действию на Django REST Framework и PostgreSQL.
 - [StripePayment](https://github.com/Tanya-dev28/StripePayment). Тестовая интеграция Stripe Checkout для товаров и заказов на Django.
-- [Laravel Task Manager](https://github.com/Tanya-dev28/php_project-). API задач с проверкой прав владельца и тестами на PHP, Laravel и PostgreSQL.
+- [Laravel Task Manager](https://github.com/Tanya-dev28/laravel-task-manager). API задач с проверкой прав владельца и тестами на PHP, Laravel и PostgreSQL.
 
 ![Просмотры профиля](https://komarev.com/ghpvc/?username=Tanya-dev28&label=Profile%20views&color=306998&style=flat)
+
+## Контакты
+
+[Telegram @tat_2828](https://t.me/tat_2828)
+
